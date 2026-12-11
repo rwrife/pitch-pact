@@ -42,3 +42,4 @@ __pycache__/
 # Local test caches
 .build-m6/
 .swift-home/
+.worktrees/
